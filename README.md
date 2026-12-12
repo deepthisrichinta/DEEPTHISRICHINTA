@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Deepthi Sri Chinta! 👋
 
-<!--
-**deepthisrichinta/DEEPTHISRICHINTA** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Final-year BTech Computer Science Engineering Student
 
-Here are some ideas to get you started:
+💻 Aspiring AI & Data Engineer
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🌱 Currently learning Python, Data Structures & Algorithms, and AI/ML.
+
+🔍 Interested in Artificial Intelligence, Machine Learning, Data Engineering and Software Development.
+
+🛠️ Technical Skills:
+- Programming: Python, Java
+- Database: SQL, MongoDB
+- Web: HTML, CSS
+- Domain: Artificial Intelligence & Machine Learning
+
+🚀 Experience:
+- AI & Machine Learning Internship at XLR
+- Participated in Spark 2.0 Startup Bootcamp
+- Worked on academic and hackathon projects.
+
+🎯 Goals:
+- Build real-world projects.
+- Strengthen problem-solving skills.
+- Learn new technologies.
+- Contribute to meaningful projects.
+
+📫 Let's connect and learn together!
